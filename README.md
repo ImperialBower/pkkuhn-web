@@ -2,6 +2,8 @@
 
 Interactive Kuhn poker trainer powered by [pkcore](https://github.com/ImperialBower/pkcore) + WebAssembly.
 
+Ready for a bigger game? Try [pkleduc-web](https://github.com/ImperialBower/pkleduc-web), the same idea for Leduc hold'em.
+
 ## Kuhn Poker Resources
 
 - [Kuhn Poker — Wikipedia](https://en.wikipedia.org/wiki/Kuhn_poker) — Overview of the game, rules, and Nash equilibrium analysis
