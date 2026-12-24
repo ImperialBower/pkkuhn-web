@@ -285,7 +285,7 @@ dependencies = [
 
 [[package]]
 name = "pkkuhn-web"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "console_error_panic_hook",
  "pkcore",

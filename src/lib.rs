@@ -7,6 +7,21 @@ pub fn main() {
     console_error_panic_hook::set_once();
 }
 
+// ── App info ──────────────────────────────────────────────────────────────────
+
+/// Facts about this build of the web app.
+#[wasm_bindgen]
+pub struct AppInfo;
+
+#[wasm_bindgen]
+impl AppInfo {
+    /// The web app version, from `Cargo.toml`. This is not the `pkcore` version.
+    #[must_use]
+    pub fn version() -> String {
+        env!("CARGO_PKG_VERSION").to_string()
+    }
+}
+
 // ── Parsing helpers ───────────────────────────────────────────────────────────
 
 fn parse_card(s: &str) -> Option<KuhnCard> {

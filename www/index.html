@@ -731,7 +731,7 @@
 <body>
 
 <h1>♠ Kuhn Poker Trainer ♥</h1>
-<p class="subtitle" id="subtitle">Powered by pkcore + WebAssembly &nbsp;·&nbsp; You are P0, AI is P1</p>
+<p class="subtitle" id="subtitle">Kuhn Poker Trainer<span id="app-version"></span> &nbsp;·&nbsp; Powered by pkcore + WebAssembly &nbsp;·&nbsp; <span id="subtitle-role">You are P0, AI is P1</span></p>
 
 <div class="role-toggle">
   <button class="role-btn active" id="role-p0">Play as P0</button>
@@ -845,7 +845,7 @@
 </footer>
 
 <script type="module">
-import init, { deal, apply_action, gto_action, p0_hint, full_strategy_table, run_cfr, exploitability_at } from './pkg/pkkuhn_web.js';
+import init, { AppInfo, deal, apply_action, gto_action, p0_hint, full_strategy_table, run_cfr, exploitability_at } from './pkg/pkkuhn_web.js';
 
 // ── State ─────────────────────────────────────────────────────────────────────
 
@@ -889,7 +889,8 @@ const roleP0Btn   = document.getElementById('role-p0');
 const roleP1Btn   = document.getElementById('role-p1');
 const labelTop    = document.getElementById('label-top');
 const labelBottom = document.getElementById('label-bottom');
-const subtitleEl  = document.getElementById('subtitle');
+const subtitleRoleEl = document.getElementById('subtitle-role');
+const appVersionEl   = document.getElementById('app-version');
 
 // ── Boot ──────────────────────────────────────────────────────────────────────
 
@@ -897,6 +898,7 @@ async function boot() {
   try {
     await init();
     wasmReady = true;
+    appVersionEl.textContent = ' v' + AppInfo.version();
     renderStrategyTable();
     renderActionArea(['deal']);
     setStatus('Deal to start a new hand.');
@@ -1378,8 +1380,7 @@ function switchToMode(asP1) {
 
   roleP0Btn.classList.toggle('active', !asP1);
   roleP1Btn.classList.toggle('active', asP1);
-  subtitleEl.textContent = 'Powered by pkcore\u00a0+\u00a0WebAssembly\u00a0\u00b7\u00a0You are ' +
-    (asP1 ? 'P1, AI is P0' : 'P0, AI is P1');
+  subtitleRoleEl.textContent = asP1 ? 'You are P1, AI is P0' : 'You are P0, AI is P1';
   labelTop.textContent    = asP1 ? 'You (P1)'      : 'Opponent (P1)';
   labelBottom.textContent = asP1 ? 'Opponent (P0)' : 'You (P0)';
 
