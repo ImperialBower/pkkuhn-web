@@ -1,6 +1,6 @@
 [package]
 name = "pkkuhn-web"
-version = "0.3.0"
+version = "0.3.1"
 authors = ["electronicpanopticon <gaoler@electronicpanopticon.com>"]
 edition = "2024"
 rust-version = "1.100.1"
