@@ -13,3 +13,11 @@ Interactive Kuhn poker trainer powered by [pkcore](https://github.com/ImperialBo
 - [Building a Poker AI Part 6: Beating Kuhn Poker with CFR Using Python](https://ai.plainenglish.io/building-a-poker-ai-part-6-beating-kuhn-poker-with-cfr-using-python-1b4172a6ab2d) — Step-by-step CFR implementation in Python
 - [Counterfactual Regret Minimization on Kuhn Poker — labml.ai](https://nn.labml.ai/cfr/kuhn/index.html) — Annotated CFR implementation with inline explanations
 
+## License
+
+Licensed under either of
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
+- MIT license ([LICENSE-MIT](LICENSE-MIT))
+
+at your option. Versions before 0.3.0 were licensed under GPL-3.0-or-later.
