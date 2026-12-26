@@ -1,5 +1,5 @@
 {
-  "name": "pkkuhn-web-tests",
+  "name": "pktoy-kuhn-tests",
   "private": true,
   "scripts": {
     "test": "playwright test",

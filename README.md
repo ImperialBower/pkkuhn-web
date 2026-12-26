@@ -1,8 +1,8 @@
-# pkkuhn-web
+# pktoy-kuhn
 
 Interactive Kuhn poker trainer powered by [pkcore](https://github.com/ImperialBower/pkcore) + WebAssembly.
 
-Ready for a bigger game? Try [pkleduc-web](https://github.com/ImperialBower/pkleduc-web), the same idea for Leduc hold'em.
+Ready for a bigger game? Try [pktoy-leduc](https://github.com/ImperialBower/pktoy-leduc), the same idea for Leduc hold'em.
 
 ## Kuhn Poker Resources
 

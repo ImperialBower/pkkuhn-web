@@ -1,4 +1,4 @@
-# Demo Utility Evaluation — pkkuhn-web
+# Demo Utility Evaluation — pktoy-kuhn
 
 *Evaluated against the `pkcore` library surface as exposed through the WASM shim in `src/lib.rs` and the trainer UI in `www/index.html`.*
 
@@ -6,7 +6,7 @@
 
 ## What the demo is
 
-`pkkuhn-web` is a single-page Kuhn Poker Trainer: the user plays as P0 against a GTO AI (P1) rendered
+`pktoy-kuhn` is a single-page Kuhn Poker Trainer: the user plays as P0 against a GTO AI (P1) rendered
 entirely in the browser via a compiled WebAssembly module. It exposes three stateless WASM functions
 (`deal`, `apply_action`, `gto_action`) that the HTML/JS front-end calls through `wasm-bindgen`.
 

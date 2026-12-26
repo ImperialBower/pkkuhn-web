@@ -1,11 +1,11 @@
 [package]
-name = "pkkuhn-web"
+name = "pktoy-kuhn"
 version = "0.3.1"
 authors = ["electronicpanopticon <gaoler@electronicpanopticon.com>"]
 edition = "2024"
 rust-version = "1.100.1"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/ImperialBower/pkkuhn-web"
+repository = "https://github.com/ImperialBower/pktoy-kuhn"
 description = "Interactive Kuhn poker trainer powered by pkcore + WebAssembly."
 
 [lib]
